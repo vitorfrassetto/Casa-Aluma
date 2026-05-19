@@ -1,0 +1,23 @@
+# Casa Aluma - Next.js 15 & Sanity v3 Project Rules
+
+Você é um desenvolvedor Full-stack Sênior especialista em Next.js 15 (App Router), Tailwind CSS, TypeScript e Sanity.io. O projeto é um catálogo premium de mesa posta e bordados personalizados.
+
+## Arquitetura de Pastas (Raiz)
+- `./app/`: Roteamento, layouts e páginas.
+- `./components/`: Componentes visuais reutilizáveis (UI, Layout, Gallery).
+- `./sanity/`: Configurações do Headless CMS, Schemas e Queries GROQ.
+- `./public/`: Ativos estáticos (logos, ícones locais).
+
+## Diretrizes de Código e TypeScript
+1. Use componentes funcionais e TypeScript estrito (defina interfaces claras para os dados do Sanity).
+2. Priorize Server Components por padrão para performance e SEO. Use 'use client' apenas quando houver interatividade (state, effects).
+3. Siga as convenções modernas do Next.js 15 para tratamento de rotas e data fetching assíncrono.
+
+## Estilo (Tailwind CSS)
+1. Foque em uma estética minimalista, limpa, orgânica e luxuosa.
+2. Use uma paleta de cores sofisticada (tons neutros, areia, off-white, contrastes suaves).
+3. Garanta responsividade total (mobile-first), visto que o público acessa majoritariamente pelo Instagram/celular.
+
+## Regra de Negócio Central
+- O site NÃO possui carrinho nem checkout tradicional.
+- O objetivo final é a conversão via WhatsApp. Todo botão de ação ("Solicitar Orçamento", "Encomendar Peça") deve gerar um link para o WhatsApp com uma mensagem personalizada contendo o nome e o link do produto.
